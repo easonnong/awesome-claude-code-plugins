@@ -324,6 +324,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [social-vision](./plugins/social-vision)
 - [x-skills](https://github.com/sergebulaev/x-skills)
 - [yaohe](./plugins/yaohe)
+- [neougc-agent-skills](https://github.com/neougc/agent-skills) - MIT Agent Skills & remote MCP (`https://neougc.com/mcp`) for multi-model AI UGC video ad quotes, script formulas, and shot-by-shot ad remakes
 
 ### Project & Product Management
 - [bleu](https://github.com/Nirvaan05/Bleu-plugin)
